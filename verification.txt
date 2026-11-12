@@ -1,0 +1,27 @@
+Final diagonal IK + four-bar firmware: independent numerical checks PASS
+23432 four-leg frames checked across 100 diagonal cycles, all individual leg tests, and sampled controlled-stop paths.
+PASS: calibrated home values preserved; eight unique PCA9685 channels.
+PASS: correct diagonal swing membership and equal pair clearance; stance height stays constant.
+PASS: individual tests hold other legs at home and return the tested leg to home.
+PASS: sampled stop lowering holds forward coordinates, then returns home.
+PASS: all sampled targets reachable and within configured 0-180 software limits.
+PASS: unreachable and fully extended singular targets rejected.
+Maximum FK/IK round-trip error (double precision): 5.71e-14 mm.
+Preserved home pulses, hips then knees, LR/LF/RF/RR: [1884, 1884, 1245, 904, 1472, 1575, 1523, 1245]
+Calculated command angle envelopes, hip then knee:
+  Joint 0: 127.903 to 131.813 software degrees
+  Joint 1: 127.903 to 131.813 software degrees
+  Joint 2: 66.187 to 70.097 software degrees
+  Joint 3: 33.187 to 37.097 software degrees
+  Joint 4: 85.097 to 90.234 software degrees
+  Joint 5: 95.097 to 100.234 software degrees
+  Joint 6: 94.766 to 99.903 software degrees
+  Joint 7: 67.766 to 72.903 software degrees
+
+Four-bar closure verified at each path sample with the selected -1 assembly branch.
+Runnable defaults use a 3 mm in-plane offset toward positive rocker angle. This remains an unmeasured assumption.
+These are independent numerical path checks, not execution of compiled Arduino firmware.
+Arduino CLI compile attempted with Uno AVR core 1.8.8. Windows could not launch avr-g++.exe:
+Illegal System DLL Relocation. Therefore firmware compilation is NOT verified here.
+No robot upload or physical testing was performed. Geometry, signed calibration, loaded motion and balance remain unverified.
+PASS: 448 additional closure checks across reported length/offset-range corners under the assumed in-plane alignment.
