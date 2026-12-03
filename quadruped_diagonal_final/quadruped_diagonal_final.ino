@@ -77,10 +77,10 @@ const float MAX_KNEE_SERVO_DEGREES[LEG_COUNT] = {180, 180, 180, 180};
 
 const float HOME_FOOT_FORWARD_MM = 2.0f;
 const float HOME_FOOT_DOWN_MM = 195.0f;
-const float HALF_STEP_DISTANCE_MM = 18.0f; // rear-to-front sweep = 12 mm
+const float HALF_STEP_DISTANCE_MM = 24.0f; // rear-to-front sweep = 12 mm
 const float FOOT_CLEARANCE_MM = 6.0f; // small start: short coupler limits knee travel
-const uint16_t DIAGONAL_STEP_DURATION_MS = 1000;
-const uint16_t FOUR_FEET_CONTACT_PAUSE_MS = 150;
+const uint16_t DIAGONAL_STEP_DURATION_MS = 600;
+const uint16_t FOUR_FEET_CONTACT_PAUSE_MS = 140;
 const uint16_t INDIVIDUAL_TEST_DURATION_MS = 1600;
 const uint16_t INITIAL_HOME_SETTLE_MS = 800;
 const uint16_t STOP_LOWER_DURATION_MS = 600;
